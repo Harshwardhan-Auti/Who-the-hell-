@@ -11,15 +11,18 @@ public class CrateTester : MonoBehaviour
 
 
     private bool isOpening = false;
-    public bool isPanelOpen => isOpening;
+    public bool isCrateOpening => isOpening;
 
     private CrateOpener opener = new CrateOpener();
 
-    [Header("GameManger")]
-    public GameManager gameManagerScript;
+   
+    private GameManager gameManagerScript;
 
 
-
+    public void Start()
+    {
+        gameManagerScript = GameManager.instance;
+    }
 
 
 

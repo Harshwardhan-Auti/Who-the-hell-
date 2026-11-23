@@ -3,34 +3,6 @@
     "name": "CrateOpening",
     "maps": [
         {
-            "name": "Crate",
-            "id": "62105a1b-c8c0-4b56-9edb-f5e368feb84b",
-            "actions": [
-                {
-                    "name": "OpenCrate",
-                    "type": "Button",
-                    "id": "47ec2169-54b6-4475-ad9a-c07ac7292687",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                }
-            ],
-            "bindings": [
-                {
-                    "name": "",
-                    "id": "4e843ce5-1751-4260-a635-c6a692bba0aa",
-                    "path": "<Keyboard>/space",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "OpenCrate",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                }
-            ]
-        },
-        {
             "name": "Ui",
             "id": "bf3fe8a8-c088-44e5-bd36-4d22f1aab12a",
             "actions": [
@@ -38,6 +10,24 @@
                     "name": "OpenInventory",
                     "type": "Button",
                     "id": "f87ad817-1214-4117-991d-4964aaf365c9",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "OpenMenu",
+                    "type": "Button",
+                    "id": "d40a754a-4762-47b7-b0ee-9c08984f9ce1",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "OpenCrate",
+                    "type": "Button",
+                    "id": "5c7ad18b-aa0f-423a-98be-3bbaec3d608a",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -53,6 +43,28 @@
                     "processors": "",
                     "groups": "",
                     "action": "OpenInventory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cc58f29b-f9d6-4c84-8a3f-d2dc5ecf041a",
+                    "path": "<Keyboard>/j",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "OpenMenu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e073e760-44d2-4ba4-9124-a3b8470ca7a8",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "OpenCrate",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
