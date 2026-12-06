@@ -16,6 +16,12 @@ The core gameplay revolves around progression, rewards, and the satisfaction of 
 - **Open Crates:** Spend your hard-earned money to unlock crates.
 - **Discover Rewards:** Find out what each crate has to offer.
 - **Progress:** Keep earning and opening crates as you work towards better rewards.
+- 
+## Gameplay Preview
+
+<p align="center">
+  <img src="Screenshots/crate-opening.gif" width="85%" alt="Crate Opening Gameplay" />
+</p>
 
 ## Screenshots
 
