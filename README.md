@@ -19,13 +19,15 @@ The core gameplay revolves around progression, rewards, and the satisfaction of 
 
 ## Screenshots
 
+## Screenshots
+
 <p align="center">
-  <img src="Screenshots/gameplay-01.png" width="48%" />
-  <img src="Screenshots/gameplay-02.png" width="48%" />
+  <img src="Screenshots/Screenshotsgameplay-01.png" width="48%" />
+  <img src="Screenshots/Screenshotsgameplay-02.png" width="48%" />
 </p>
+
 <p align="center">
-  <img src="Screenshots/gameplay-03.png" width="48%" />
-  <img src="Screenshots/gameplay-04.png" width="48%" />
+  <img src="Screenshots/Screenshotsgameplay-03.png" width="48%" />
 </p>
 
 ## Built With
