@@ -23,7 +23,7 @@ The core gameplay revolves around progression, rewards, and the satisfaction of 
   <img src="Screenshots/crate-opening.gif" width="85%" alt="Crate Opening Gameplay" />
 </p>
 
-## Screenshots
+
 
 ## Screenshots
 
